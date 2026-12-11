@@ -41,7 +41,7 @@ lint:
     - pylint
     - pyright
     - basedpyright
-    - renovate@45.27.0
+    - renovate@45.28.5
     - ruff
     - shellcheck@0.12.0
     - shfmt@3.6.0
