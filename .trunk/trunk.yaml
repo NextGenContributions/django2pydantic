@@ -36,12 +36,12 @@ lint:
     - markdown-table-prettify@4.1.0
     - markdownlint-cli2@0.25.0
     - mypy
-    - osv-scanner@2.8.0
+    - osv-scanner@2.8.1
     - prettier@3.10.3
     - pylint
     - pyright
     - basedpyright
-    - renovate@45.44.5
+    - renovate@45.47.6
     - ruff
     - shellcheck@0.12.0
     - shfmt@3.6.0
